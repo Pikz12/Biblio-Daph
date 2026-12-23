@@ -1,0 +1,51 @@
+LA BIBLIOTHÈQUE DE DAPHNÉ — VERSION IPHONE (web app installable)
+================================================================
+
+Ce dossier contient l'app complète. Elle doit être mise en ligne une fois,
+à une adresse https, pour pouvoir s'installer sur l'iPhone. Ensuite, elle
+fonctionne aussi sans internet.
+
+
+1. METTRE L'APP EN LIGNE (gratuit, avec GitHub Pages, environ 10 minutes)
+--------------------------------------------------------------------------
+1. Crée un compte gratuit sur https://github.com
+2. Crée un nouveau dépôt (bouton « New repository »).
+   Nom : Biblio-Daph   ·   Visibilité : Public   ·   Crée-le.
+3. Sur la page du dépôt, choisis « uploading an existing file » et glisse
+   les fichiers de ce dossier (pas le dossier lui-même) :
+   index.html, sw.js, manifest.webmanifest, icon-180.png, icon-192.png,
+   icon-512.png (ce fichier LISEZMOI.txt est facultatif).
+   Puis « Commit changes ».
+4. Dans le dépôt : Settings › Pages.
+   Source : « Deploy from a branch », branche « main », dossier « / (root) ».
+   Enregistre, puis attends une ou deux minutes.
+5. L'adresse de l'app s'affiche en haut de cette page, du genre :
+   https://pikz12.github.io/Biblio-Daph/
+
+Seul le code de l'app est en ligne. Les livres et l'inventaire restent
+sur l'appareil : rien n'est envoyé dans le dépôt.
+
+
+2. L'INSTALLER SUR L'IPHONE
+----------------------------
+1. Ouvre l'adresse dans Safari.
+2. Touche Partager, puis « Sur l'écran d'accueil », puis Ajouter.
+3. Ouvre l'app depuis sa nouvelle icône.
+4. Au premier scan, autorise l'accès à la caméra.
+
+
+3. À SAVOIR
+-----------
+• Scanner : bouton « Caméra » à côté des cases de scan (Bibliothèque et
+  Inventaire). Le lecteur NETUM peut aussi se jumeler à l'iPhone en
+  Bluetooth : il tape les codes comme un clavier.
+• Compter plusieurs fois le même objet avec la caméra : éloigne-le, puis
+  revise-le. Laisser le code devant la caméra ne compte qu'une fois.
+• Imprimer : la QL-800 se branche en USB au Mac, l'iPhone ne peut pas lui
+  parler. Dans l'onglet Étiquettes, « Télécharger le PDF » ouvre la feuille
+  de partage : envoie-le au Mac par AirDrop, puis imprime-le depuis Aperçu.
+• Données : celles de l'iPhone sont séparées de celles du Mac. Pour passer
+  de l'un à l'autre, utilise « Copie de secours » (télécharger d'un côté,
+  restaurer de l'autre). Fais une copie de temps en temps.
+• Mettre à jour l'app plus tard : remplace index.html et sw.js dans le
+  dépôt GitHub. L'app propose de se recharger à la prochaine ouverture.
